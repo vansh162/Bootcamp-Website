@@ -1,0 +1,154 @@
+/* -------------head css------------------------- */
+/* ------------------------nav css-------------------- */
+.setnav{
+    margin-left: 750px;
+}
+/* -----------------end nav css--------------------- */
+/* ------------------end head css------------------- */
+
+/* ------------------section 1 css---------------------------- */
+.img1{
+    height: 500px;
+    width: 600px;
+}
+.sec1flex{
+margin-top: 230px;
+margin-left: 120px;
+width: 700px;
+height: 300px;
+
+}
+.sec1img{
+    margin-top: 100px;
+    height: 445px;
+}
+.sec1sign{
+    height: 148px;
+}
+.signup{
+    display: inline-block;
+    margin-top: 55px;
+    margin-left: 120px;
+}
+.inputemail{
+    margin-left: 300px;
+    margin-top: 55px;
+}
+.inputmain{
+    border-radius: 5px;
+    height: 45px;
+    width: 570px;
+    border: 0;
+}
+.subbtn{
+border-top-right-radius: 5px;  
+border-end-end-radius: 5px;  
+height: 45px;
+    width: 100px;
+    position: absolute;
+    margin-left: -10px;
+    border: 0;
+    color: white;
+    background:black;
+
+}
+
+/* ---------------------end of section 1 css------------------- */
+
+/* -----------------------------start of section 2 css----------------------- */
+.cards123{
+    border: 0;
+    margin-left: 100px;
+}
+/* -----------------------------end of section 2 css----------------------- */
+
+/* -----------------------------responsive media queries------------------- */
+@media (max-width: 1200px) {
+    .setnav{
+        margin-left: auto;
+    }
+    .sec1flex{
+        margin-left: 60px;
+        width: auto;
+    }
+}
+
+@media (max-width: 992px) {
+    main section:first-of-type > .d-flex{
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 32px;
+    }
+
+    .setnav{
+        margin-left: 0;
+    }
+
+    .sec1flex{
+        margin: 160px 16px 24px;
+        width: 100%;
+    }
+
+    .sec1img{
+        margin: 0 auto;
+    }
+
+    .img1{
+        width: 100%;
+        max-width: 420px;
+        height: auto;
+    }
+
+    .bg-primary.d-flex{
+        flex-direction: column;
+        align-items: center;
+        padding: 24px 16px;
+        gap: 16px;
+    }
+
+    .sec1sign{
+        height: auto;
+    }
+
+    .signup{
+        margin: 0;
+    }
+
+    .inputemail{
+        margin: 0;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+    }
+
+    .inputmain{
+        width: 100%;
+    }
+
+    .subbtn{
+        width: 100%;
+        position: static;
+        margin: 0;
+    }
+
+    .cards123{
+        margin-left: 0;
+    }
+}
+
+@media (max-width: 576px) {
+    .sec1flex{
+        margin-top: 140px;
+    }
+
+    .img1{
+        max-width: 320px;
+    }
+
+    .signup{
+        font-size: 1.5rem;
+    }
+}
